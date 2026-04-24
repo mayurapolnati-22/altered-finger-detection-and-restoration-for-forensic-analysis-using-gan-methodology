@@ -1,0 +1,1 @@
+# altered-finger-detection-and-restoration-for-forensic-analysis-using-gan-methodology
